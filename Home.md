@@ -1,6 +1,6 @@
 ###### Welcome to the SSLabBooking wiki!
 
-상상랩 예약 현황을 한 눈에 확인하고 손쉽게 예약할 수 있는 **SSLabBooking Project** 입니다!
+상상랩 예약 현황을 한 눈에 확인하고 손쉽게 예약할 수 있는 <br> **SSLabBooking Project** 입니다!
 
 <img src="https://user-images.githubusercontent.com/89799183/166154736-db9fba9d-d320-4871-9cdb-5b795f3721b7.jpg" width="300px" height="200px" title="px(픽셀) 크기 설정" alt="RubberDuck"></img><br/>
 
